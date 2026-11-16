@@ -1,0 +1,12 @@
+{
+    "asset": "17496f0fa63d06944a8d9ee30cc6cbbe",
+    "fileName": "01a1d1c2-d86c-7101-9c67-edc796b84d00_Preview.jpg",
+    "prompt": "Top-down view of a frozen lake surface, crystalline ice with internal cracks, shimmering light reflections, translucent cyan and white, seamless tileable, high detail, stylized fantasy look. High quality terrain texture.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1072441984,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

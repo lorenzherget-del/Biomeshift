@@ -1,0 +1,12 @@
+{
+    "asset": "6bf8789d01f32ef4fb456a587dd7a729",
+    "fileName": "01a1d1bc-803a-724e-9690-e266681cc7c4_Preview.jpg",
+    "prompt": "Stylized shimmering crystalline ice, translucent with glowing highlights and internal frost cracks, seamless tileable texture, vibrant blue and cyan tones, icy surface.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1660128898,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

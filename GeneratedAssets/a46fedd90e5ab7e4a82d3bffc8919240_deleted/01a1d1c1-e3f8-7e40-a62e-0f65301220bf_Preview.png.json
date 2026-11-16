@@ -1,0 +1,12 @@
+{
+    "asset": "a46fedd90e5ab7e4a82d3bffc8919240",
+    "fileName": "01a1d1c1-e3f8-7e40-a62e-0f65301220bf_Preview.png",
+    "prompt": "Create a full PBR material for shimmering stylized ice. Include BaseColor, Normal Map, and Mask Map. The ice should be light blue and white, with crystalline structure and sparkling highlights. Tileable.",
+    "negativePrompt": "",
+    "model": "gemini-3.1-flash-texture",
+    "modelName": "Gemini 3.1 Nano Banana 2",
+    "customSeed": 1990086103,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

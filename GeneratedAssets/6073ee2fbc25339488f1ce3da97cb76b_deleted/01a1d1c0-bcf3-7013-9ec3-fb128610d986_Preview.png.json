@@ -1,0 +1,12 @@
+{
+    "asset": "6073ee2fbc25339488f1ce3da97cb76b",
+    "fileName": "01a1d1c0-bcf3-7013-9ec3-fb128610d986_Preview.png",
+    "prompt": "Stylized crystalline ice, shimmering translucent surface, frost cracks, sparkling highlights, tileable PBR material with BaseColor, Normal, and MaskMap. High detail blue and white ice.",
+    "negativePrompt": "",
+    "model": "scenario-texture",
+    "modelName": "Scenario Texture",
+    "customSeed": 1605270552,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

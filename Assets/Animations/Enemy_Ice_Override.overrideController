@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Enemy_Ice_Override
+  m_Controller: {fileID: 9100000, guid: 13f5a54577f2a9645a4717108ae0a5d0, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 9eb44cc2800bbd04d93370faf5565ea9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: bc90585801820494bb12958687f0e57e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 860793b9e673c1c48baf1c8876c4f1d9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 141ae2d1f8000b346babef9d0d57adf4, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 42acdca77f719174b9dcd6ab7cbb5e2a, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 125abff0c2ae4a543a13cc3d12fa38c0, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 0e729ebed3ad2704c896b0f58833f1e3, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 060830eeb1413fa4796c3d3cae36f30b, type: 2}

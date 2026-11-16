@@ -1,0 +1,12 @@
+{
+    "asset": "f8b1212686ee5d947bd4267b5f8b94b5",
+    "fileName": "01a1d1be-8bd1-72f7-8720-be6ac9ae9298_Preview.jpg",
+    "prompt": "Stylized shimmering crystalline ice, translucent with glowing highlights and internal frost cracks, seamless tileable texture, vibrant blue and cyan tones, icy surface. PBR material with high smoothness and metallic properties for shimmering effect.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 1279205887,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}

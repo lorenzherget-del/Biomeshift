@@ -1,0 +1,12 @@
+{
+    "asset": "144f71e74a219b74f824dd512a88e4e9",
+    "fileName": "01a1d1c0-340d-7b86-9546-587ea4101791_Preview.jpg",
+    "prompt": "Highly detailed shimmering ice texture, crystalline structure with translucent depths, frost cracks, sparkling highlights, light blue and cyan tones, seamless tileable. PBR with Normal and Smoothness maps. Stylized but realistic lighting.",
+    "negativePrompt": "",
+    "model": "realistic-textures-3-0",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 934208379,
+    "w3CTraceId": "",
+    "feedback": 0,
+    "refinementMode": "Generation"
+}
