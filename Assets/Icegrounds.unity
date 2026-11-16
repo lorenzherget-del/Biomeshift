@@ -11523,6 +11523,10 @@ PrefabInstance:
       propertyPath: maxHealth
       value: 300
       objectReference: {fileID: 0}
+    - target: {fileID: 3466010653373719935, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4368537392652735155, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
       propertyPath: m_Enabled
       value: 0
@@ -11567,7 +11571,8 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4368537392652735155, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -14024,8 +14029,8 @@ Terrain:
   m_Enabled: 1
   serializedVersion: 6
   m_TerrainData: {fileID: 15600000, guid: e100508bd116a19468618e6ce138b03e, type: 2}
-  m_TreeDistance: 2000
-  m_TreeBillboardDistance: 1000
+  m_TreeDistance: 300
+  m_TreeBillboardDistance: 300
   m_TreeCrossFadeLength: 5
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 250

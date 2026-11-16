@@ -12482,6 +12482,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
+    - target: {fileID: 3466010653373719935, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
+      propertyPath: m_ApplyRootMotion
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 3808217760063256846, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
       propertyPath: hideHeadInFirstPerson
       value: 1
@@ -12526,11 +12530,16 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5820633077736655605, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
+      propertyPath: far clip plane
+      value: 500
+      objectReference: {fileID: 0}
     - target: {fileID: 7640797623507642950, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4368537392652735155, guid: 05e2f9a2918ef8242a8f8da381570db8, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
@@ -37902,7 +37911,7 @@ Terrain:
   serializedVersion: 6
   m_TerrainData: {fileID: 15600000, guid: 11e11e1d150a7a84383d23a815255a5e, type: 2}
   m_TreeDistance: 5000
-  m_TreeBillboardDistance: 50
+  m_TreeBillboardDistance: 250
   m_TreeCrossFadeLength: 5
   m_TreeMaximumFullLODCount: 50
   m_DetailObjectDistance: 80
@@ -40580,17 +40589,21 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 540596789533824176, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2340106591488378353, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.1919192
       objectReference: {fileID: 0}
     - target: {fileID: 2340106591488378353, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2340106591488378353, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
       propertyPath: m_AnchorMin.x
-      value: 0
+      value: 0.1919192
       objectReference: {fileID: 0}
     - target: {fileID: 3078530355044070706, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
       propertyPath: m_Pivot.x
@@ -40678,11 +40691,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8572691432380152561, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
       propertyPath: m_AnchorMax.x
-      value: 0
+      value: 0.1919192
       objectReference: {fileID: 0}
     - target: {fileID: 8572691432380152561, guid: cea84b6ddd325bb419bd37ee34e2f65e, type: 3}
       propertyPath: m_AnchorMax.y
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
