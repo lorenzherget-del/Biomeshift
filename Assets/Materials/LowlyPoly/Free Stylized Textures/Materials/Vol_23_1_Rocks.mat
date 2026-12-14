@@ -46,15 +46,19 @@ Material:
     m_TexEnvs:
     - _BaseMap:
         m_Texture: {fileID: 2800000, guid: baf23df249cc3974fafd9a18167df712, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Scale: {x: 0.27, y: -0.36}
         m_Offset: {x: 0, y: 0}
     - _BumpMap:
         m_Texture: {fileID: 2800000, guid: 89afee2ff7c99f14fb6b93db354adbc5, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 0.87, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _MainTex:
         m_Texture: {fileID: 2800000, guid: baf23df249cc3974fafd9a18167df712, type: 3}
-        m_Scale: {x: 1, y: 1}
+        m_Scale: {x: 0.27, y: -0.36}
         m_Offset: {x: 0, y: 0}
     - _OcclusionMap:
         m_Texture: {fileID: 2800000, guid: ef520d91c394e83498031f05027a96fa, type: 3}
@@ -71,8 +75,12 @@ Material:
     m_Ints: []
     m_Floats:
     - _GlossMapScale: 0.344
-    - _OcclusionStrength: 0.664
-    - _Smoothness: 0.344
-    m_Colors: []
+    - _OcclusionStrength: 0.56
+    - _Parallax: 0.08
+    - _Smoothness: 0.43
+    - _SmoothnessTextureChannel: 0
+    m_Colors:
+    - _BaseColor: {r: 1, g: 0.4766896, b: 0, a: 1}
+    - _Color: {r: 1, g: 0.47668958, b: 0, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
